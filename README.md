@@ -45,8 +45,7 @@ workstation extras (`plasma-systemmonitor`, `filelight`, `partitionmanager`,
 
 - `charly.yml` — the `kde-desktop:` candy entity (description, `require`,
   `candy`, `distro`, `service`, `plan`).
-- `.github/workflows/tag-on-merge.yml` — CalVer tag + `CHANGELOG/` on merge.
-- `CHANGELOG/` — per-Calver history.
+- `.github/workflows/tag-on-merge.yml` — the CalVer tag at every merge commit.
 - `README.md` — this user overview.
 
 ## Related
